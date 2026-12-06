@@ -1,38 +1,277 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #fceaf2;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #792c50;
+}
+
+/* Main application container */
+
 .App {
-  text-align: center;
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(121, 44, 80, 0.08);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.App h1 {
+    text-align: center;
+    font-weight: bold;
+    margin: 0 0 25px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Counter component */
+
+.counter {
+    background-color: #fdf0f6;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 25px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.counter p {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+/* Circular increment button */
+
+.counter button {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-color: #c94d85;
+    color: white;
+    border: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 10px;
+
+    box-shadow:
+        0 7px 0 #96335f,
+        0 10px 15px rgba(150, 51, 95, 0.2);
+
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        background-color 0.15s ease;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Button rises when hovered */
+
+.counter button:hover {
+    background-color: #d65c93;
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 0 #96335f,
+        0 13px 18px rgba(150, 51, 95, 0.2);
+}
+
+/* Button sinks when pressed */
+
+.counter button:active {
+    transform: translateY(6px);
+
+    box-shadow:
+        0 1px 0 #96335f,
+        0 2px 4px rgba(150, 51, 95, 0.2);
+}
+
+/* Keyboard accessibility */
+
+.counter button:focus-visible {
+    outline: 3px solid #792c50;
+    outline-offset: 5px;
+}
+
+/* FilteredList component */
+
+.filter-list {
+    padding: 20px;
+    border: 1px solid #f1cddd;
+    border-radius: 12px;
+}
+
+.filter-list input {
+    width: 70%;
+    padding: 10px;
+    margin-right: 10px;
+    border: 1px solid #e9bfd2;
+    border-radius: 8px;
+    color: #792c50;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.filter-list input:focus {
+    outline: none;
+    border-color: #c94d85;
+    box-shadow: 0 0 0 3px rgba(201, 77, 133, 0.12);
+}
+
+/* Filter button */
+
+#produce-type {
+    background-color: #c94d85;
+    color: white;
+    border: none;
+    padding: 11px 15px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+#produce-type:hover {
+    background-color: #b13e72;
+}
+
+/* Dropdown options */
+
+.filter-list .dropdown-menu {
+    border: 1px solid #f1cddd;
+    border-radius: 8px;
+}
+
+.filter-list .dropdown-menu > li > a {
+    color: #792c50;
+}
+
+.filter-list .dropdown-menu > li > a:hover,
+.filter-list .dropdown-menu > li > a:focus {
+    background-color: #fceaf2;
+    color: #792c50;
+}
+
+/* Produce list */
+
+.filter-list > ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+.filter-list > ul > li {
+    background-color: #fdf0f6;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    text-align: left;
+    transition: background-color 0.2s ease;
+}
+
+.filter-list > ul > li:hover {
+    background-color: #f9dfeb;
+}
+
+.filter-list > ul > li:last-child {
+    margin-bottom: 0;
+}
+
+/* Application subtitle */
+
+.App h1 {
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #a56885;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Section headings */
+
+.counter h2,
+.filter-list h2 {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 18px;
+}
+
+/* Search and dropdown alignment */
+
+.filter-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.filter-controls input {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    margin: 0;
+}
+
+/* Empty search results */
+
+.empty-message {
+    background-color: #fdf0f6;
+    color: #a56885;
+    text-align: center;
+    padding: 20px;
+    margin: 20px 0 0;
+    border-radius: 8px;
+}
+
+/* Footer */
+
+.app-footer {
+    text-align: center;
+    font-size: 12px;
+    color: #a56885;
+    margin-top: 25px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 480px) {
+    .filter-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-controls input,
+    .filter-controls .dropdown,
+    #produce-type {
+        width: 100%;
+    }
+}
+
+/* Responsive design */
+
+@media (max-width: 600px) {
+    .App {
+        margin: 20px 15px;
+        padding: 20px;
+    }
+
+    .filter-list input {
+        width: 100%;
+        margin: 0 0 10px;
+    }
+
+    .filter-list {
+        padding: 15px;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .counter button,
+    .filter-list input,
+    .filter-list > ul > li,
+    #produce-type {
+        transition: none;
+    }
 }
