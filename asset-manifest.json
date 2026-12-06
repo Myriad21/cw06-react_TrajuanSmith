@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/cw06-react_TrajuanSmith/static/css/main.5998122e.css",
+    "main.js": "/cw06-react_TrajuanSmith/static/js/main.87d6bd93.js",
+    "static/media/glyphicons-halflings-regular.svg": "/cw06-react_TrajuanSmith/static/media/glyphicons-halflings-regular.060b2710bdbbe3dfe48b.svg",
+    "static/media/glyphicons-halflings-regular.ttf": "/cw06-react_TrajuanSmith/static/media/glyphicons-halflings-regular.4692b9ec53fd5972caa2.ttf",
+    "static/media/glyphicons-halflings-regular.woff": "/cw06-react_TrajuanSmith/static/media/glyphicons-halflings-regular.82b1212e45a2bc35dd73.woff",
+    "static/media/glyphicons-halflings-regular.eot": "/cw06-react_TrajuanSmith/static/media/glyphicons-halflings-regular.5be1347c682810f199c7.eot",
+    "static/media/glyphicons-halflings-regular.woff2": "/cw06-react_TrajuanSmith/static/media/glyphicons-halflings-regular.be810be3a3e14c682a25.woff2",
+    "index.html": "/cw06-react_TrajuanSmith/index.html",
+    "main.5998122e.css.map": "/cw06-react_TrajuanSmith/static/css/main.5998122e.css.map",
+    "main.87d6bd93.js.map": "/cw06-react_TrajuanSmith/static/js/main.87d6bd93.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5998122e.css",
+    "static/js/main.87d6bd93.js"
+  ]
+}
